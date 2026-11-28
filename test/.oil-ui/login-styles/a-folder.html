@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>A · แฟ้มกระดาษ</title>
+<link rel="stylesheet" href="bootstrap-icons.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&family=Noto+Serif+Thai:wght@600;700&display=swap" />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; font-family: "Sarabun", sans-serif; color: #2b1f1d;
+    background: #efe7d8;
+    background-image: repeating-linear-gradient(0deg, transparent 0 31px, rgba(67,48,46,.06) 31px 32px);
+    display: grid; place-items: center; padding: 48px 16px; }
+  .wrap { width: 100%; max-width: 980px; display: grid; grid-template-columns: 1fr 440px; gap: 72px; align-items: center; }
+  .eyebrow { font-size: 13px; letter-spacing: .18em; color: #8a6b5f; font-weight: 600; }
+  h1 { font-family: "Noto Serif Thai", serif; font-size: 52px; line-height: 1.25; margin: 14px 0 16px; color: #43302e; }
+  .org { font-size: 18px; color: #6d5a53; margin: 0 0 36px; }
+  .stamp { display: inline-flex; align-items: center; gap: 10px; border: 2px solid #b5483b; color: #b5483b;
+    padding: 6px 14px; border-radius: 6px; font-weight: 700; letter-spacing: .08em; transform: rotate(-3deg); font-size: 14px; }
+  .folder { position: relative; }
+  .tab { position: absolute; top: -34px; left: 0; height: 36px; width: 180px; background: #d9c6a5;
+    border-radius: 12px 12px 0 0; padding: 8px 18px; font-size: 13px; font-weight: 600; color: #5a463f; }
+  .card { background: #fbf7ee; border: 1px solid #d9c6a5; border-radius: 0 14px 14px 14px; padding: 40px 40px 32px;
+    box-shadow: 0 1px 0 #d9c6a5, 0 24px 48px -24px rgba(67,48,46,.35); }
+  .card h2 { margin: 0 0 4px; font-size: 24px; }
+  .card p.sub { margin: 0 0 28px; color: #7b6a63; font-size: 15px; }
+  label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+  .field { display: flex; align-items: center; gap: 10px; border-bottom: 2px solid #cdb994; padding: 10px 2px; margin-bottom: 22px; }
+  .field i { color: #9a8579; }
+  .field input { border: 0; background: transparent; font: inherit; font-size: 17px; flex: 1; outline: none; color: #2b1f1d; }
+  .field:focus-within { border-color: #43302e; }
+  button.go { width: 100%; margin-top: 8px; padding: 14px; font: inherit; font-size: 17px; font-weight: 700;
+    background: #43302e; color: #fbf7ee; border: 0; border-radius: 10px; display: flex; justify-content: center; gap: 10px; }
+  .help { margin: 24px 0 0; font-size: 13px; color: #8a7a72; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <section>
+      <div class="eyebrow">FACTORY DOCUMENT MANAGEMENT SYSTEM</div>
+      <h1>ระบบจัดการคลัง<br />เอกสารโรงงาน</h1>
+      <p class="org">บริษัท ตัวอย่างอุตสาหกรรม จำกัด</p>
+      <span class="stamp"><i class="bi bi-shield-check"></i> เอกสารควบคุม · เฉพาะพนักงาน</span>
+    </section>
+    <div class="folder">
+      <div class="tab"><i class="bi bi-folder2"></i> เข้าสู่ระบบ</div>
+      <form class="card">
+        <h2>ยินดีต้อนรับกลับมา</h2>
+        <p class="sub">ใช้บัญชีที่ได้รับจากฝ่าย IT</p>
+        <label>ชื่อผู้ใช้</label>
+        <div class="field"><i class="bi bi-person"></i><input placeholder="กรอกชื่อผู้ใช้" /></div>
+        <label>รหัสผ่าน</label>
+        <div class="field"><i class="bi bi-lock"></i><input type="password" placeholder="กรอกรหัสผ่าน" /><i class="bi bi-eye"></i></div>
+        <button class="go" type="button">เข้าสู่ระบบ <i class="bi bi-arrow-right"></i></button>
+        <p class="help">ยังไม่มีบัญชี? ติดต่อผู้ดูแลระบบ (ฝ่าย IT)</p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+[
+  {
+    "file": "a-folder.png",
+    "target": "/Users/tonkow/Downloads/test/.oil-ui/login-styles/a-folder.html",
+    "name": "แฟ้มกระดาษ",
+    "state": null,
+    "size": "1440x900",
+    "zoom": 1,
+    "thumb": true,
+    "animationWaitMs": 0,
+    "issues": [],
+    "lint": []
+  },
+  {
+    "file": "b-control.png",
+    "target": "/Users/tonkow/Downloads/test/.oil-ui/login-styles/b-control.html",
+    "name": "ห้องควบคุม",
+    "state": null,
+    "size": "1440x900",
+    "zoom": 1,
+    "thumb": true,
+    "animationWaitMs": 0,
+    "issues": [],
+    "lint": []
+  },
+  {
+    "file": "c-calm.png",
+    "target": "/Users/tonkow/Downloads/test/.oil-ui/login-styles/c-calm.html",
+    "name": "เรียบสงบ",
+    "state": null,
+    "size": "1440x900",
+    "zoom": 1,
+    "thumb": true,
+    "animationWaitMs": 0,
+    "issues": [],
+    "lint": []
+  },
+  {
+    "file": "d-shelves.png",
+    "target": "/Users/tonkow/Downloads/test/.oil-ui/login-styles/d-shelves.html",
+    "name": "ชั้นแฟ้มสี",
+    "state": null,
+    "size": "1440x900",
+    "zoom": 1,
+    "thumb": true,
+    "animationWaitMs": 0,
+    "issues": [],
+    "lint": []
+  },
+  {
+    "file": "sheet.png",
+    "width": 2656,
+    "height": 480,
+    "columns": 4,
+    "items": [
+      {
+        "naturalWidth": 720,
+        "naturalHeight": 450,
+        "width": 640,
+        "height": 400,
+        "labelHeight": 32,
+        "x": 24,
+        "y": 24,
+        "label": "แฟ้มกระดาษ",
+        "labelY": 432
+      },
+      {
+        "naturalWidth": 720,
+        "naturalHeight": 450,
+        "width": 640,
+        "height": 400,
+        "labelHeight": 32,
+        "x": 680,
+        "y": 24,
+        "label": "ห้องควบคุม",
+        "labelY": 432
+      },
+      {
+        "naturalWidth": 720,
+        "naturalHeight": 450,
+        "width": 640,
+        "height": 400,
+        "labelHeight": 32,
+        "x": 1336,
+        "y": 24,
+        "label": "เรียบสงบ",
+        "labelY": 432
+      },
+      {
+        "naturalWidth": 720,
+        "naturalHeight": 450,
+        "width": 640,
+        "height": 400,
+        "labelHeight": 32,
+        "x": 1992,
+        "y": 24,
+        "label": "ชั้นแฟ้มสี",
+        "labelY": 432
+      }
+    ],
+    "issues": []
+  }
+]

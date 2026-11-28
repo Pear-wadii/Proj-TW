@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>D · ชั้นแฟ้มสี</title>
+<link rel="stylesheet" href="bootstrap-icons.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&display=swap" />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; font-family: "Sarabun", sans-serif; color: #1f1a19; background: #fffdf8;
+    display: grid; grid-template-columns: 1fr 1fr; }
+  .art { background: #f4ede3; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 48px; }
+  .shelf { display: flex; align-items: flex-end; gap: 6px; padding: 0 8px; border-bottom: 10px solid #43302e; margin-bottom: 26px; }
+  .spine { width: 38px; border-radius: 5px 5px 0 0; position: relative; }
+  .spine::after { content: ""; position: absolute; left: 9px; right: 9px; top: 18px; height: 22px; background: rgba(255,255,255,.75); border-radius: 3px; }
+  .lean { transform: rotate(8deg); transform-origin: bottom left; margin-left: 10px; }
+  .caption { margin-top: 18px; }
+  .caption h1 { font-size: 44px; line-height: 1.2; margin: 0 0 10px; font-weight: 800; color: #43302e; }
+  .caption p { margin: 0; color: #74625b; font-size: 17px; }
+  .side { display: flex; align-items: center; justify-content: center; padding: 48px 24px; }
+  form { width: 100%; max-width: 380px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; margin-bottom: 48px; color: #43302e; }
+  .brand i { font-size: 22px; }
+  h2 { font-size: 32px; margin: 0 0 6px; }
+  .sub { color: #74625b; margin: 0 0 32px; }
+  label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+  input { width: 100%; height: 50px; border: 1.5px solid #e2d8cc; border-radius: 10px; padding: 0 14px; font: inherit; font-size: 16px; margin-bottom: 18px; background: #fff; outline: none; }
+  input:focus { border-color: #43302e; }
+  .go { width: 100%; height: 52px; border: 0; border-radius: 10px; background: #e0773a; color: #fff; font: inherit; font-size: 17px; font-weight: 700; margin-top: 6px; }
+  .help { font-size: 13px; color: #8f7f78; margin-top: 22px; }
+</style>
+</head>
+<body>
+  <section class="art">
+    <div class="shelf">
+      <div class="spine" style="height:210px;background:#3B82F6"></div>
+      <div class="spine" style="height:250px;background:#43302e"></div>
+      <div class="spine" style="height:190px;background:#10B981"></div>
+      <div class="spine" style="height:230px;background:#c1dbe8"></div>
+      <div class="spine" style="height:260px;background:#8B5CF6"></div>
+      <div class="spine" style="height:200px;background:#e0773a"></div>
+      <div class="spine" style="height:240px;background:#EC4899"></div>
+      <div class="spine" style="height:180px;background:#F59E0B"></div>
+      <div class="spine lean" style="height:220px;background:#76c16c"></div>
+    </div>
+    <div class="shelf">
+      <div class="spine" style="height:170px;background:#F59E0B"></div>
+      <div class="spine" style="height:200px;background:#c1dbe8"></div>
+      <div class="spine" style="height:160px;background:#43302e"></div>
+      <div class="spine" style="height:190px;background:#3B82F6"></div>
+      <div class="spine lean" style="height:180px;background:#EC4899"></div>
+      <div class="spine" style="height:200px;background:#10B981;margin-left:40px"></div>
+      <div class="spine" style="height:175px;background:#8B5CF6"></div>
+    </div>
+    <div class="caption">
+      <h1>ระบบจัดการคลังเอกสารโรงงาน</h1>
+      <p>บริษัท ตัวอย่างอุตสาหกรรม จำกัด</p>
+    </div>
+  </section>
+  <section class="side">
+    <form>
+      <div class="brand"><i class="bi bi-archive"></i> FDMS</div>
+      <h2>เข้าสู่ระบบ</h2>
+      <p class="sub">หยิบแฟ้มที่ต้องการได้ทันทีหลังเข้าสู่ระบบ</p>
+      <label>ชื่อผู้ใช้</label>
+      <input placeholder="กรอกชื่อผู้ใช้" />
+      <label>รหัสผ่าน</label>
+      <input type="password" placeholder="กรอกรหัสผ่าน" />
+      <button class="go" type="button">เข้าสู่ระบบ</button>
+      <p class="help">ยังไม่มีบัญชี? ติดต่อผู้ดูแลระบบ (ฝ่าย IT)</p>
+    </form>
+  </section>
+</body>
+</html>

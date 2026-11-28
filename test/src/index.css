@@ -1,0 +1,16 @@
+:root {
+  --fdms-primary: #43302e;
+  --fdms-accent: #c1dbe8;
+  --fdms-bg: #f3f4f6;
+  --bs-body-font-family: "Sarabun", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--fdms-bg);
+  font-family: var(--bs-body-font-family);
+}
+
+#root {
+  min-height: 100svh;
+}

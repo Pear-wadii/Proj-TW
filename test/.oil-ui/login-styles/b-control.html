@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>B · ห้องควบคุม</title>
+<link rel="stylesheet" href="bootstrap-icons.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; font-family: "Sarabun", sans-serif; color: #ece6e3; background: #17110f;
+    background-image: linear-gradient(rgba(193,219,232,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(193,219,232,.05) 1px, transparent 1px);
+    background-size: 48px 48px; display: flex; flex-direction: column; }
+  .mono { font-family: "IBM Plex Mono", monospace; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 22px 40px; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 14px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: .06em; }
+  .brand span.box { width: 34px; height: 34px; border-radius: 8px; background: #c1dbe8; color: #17110f; display: grid; place-items: center; }
+  .status { display: flex; align-items: center; gap: 8px; color: #9fb7c3; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #5fd38d; box-shadow: 0 0 10px #5fd38d; }
+  main { flex: 1; display: grid; grid-template-columns: 1.1fr 460px; gap: 64px; align-items: center; padding: 48px 40px; max-width: 1280px; margin: 0 auto; width: 100%; }
+  .code { color: #c1dbe8; font-size: 14px; letter-spacing: .1em; }
+  h1 { font-size: 56px; line-height: 1.2; margin: 16px 0 18px; font-weight: 700; }
+  h1 em { font-style: normal; color: #c1dbe8; }
+  .lead { color: #a99891; font-size: 18px; max-width: 520px; margin: 0 0 40px; }
+  .rows { border-top: 1px solid rgba(255,255,255,.1); max-width: 520px; }
+  .rows div { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.1); font-size: 14px; color: #c9bdb8; }
+  .rows div span:last-child { color: #7f9aa8; }
+  .panel { background: #241a18; border: 1px solid rgba(255,255,255,.1); border-radius: 16px; padding: 36px; position: relative; }
+  .panel::before { content: ""; position: absolute; left: 36px; right: 36px; top: -1px; height: 2px; background: #c1dbe8; }
+  .panel h2 { margin: 0 0 6px; font-size: 24px; }
+  .panel .sub { color: #a99891; margin: 0 0 28px; font-size: 15px; }
+  label { display: block; font-size: 13px; color: #a99891; margin-bottom: 8px; letter-spacing: .04em; }
+  .field { display: flex; align-items: center; gap: 12px; background: #17110f; border: 1px solid rgba(255,255,255,.12); border-radius: 10px; padding: 0 14px; margin-bottom: 18px; height: 52px; }
+  .field:focus-within { border-color: #c1dbe8; }
+  .field i { color: #7f6f69; }
+  .field input { flex: 1; border: 0; background: transparent; color: #fff; font: inherit; font-size: 16px; outline: none; }
+  .go { width: 100%; height: 52px; margin-top: 10px; border: 0; border-radius: 10px; background: #c1dbe8; color: #17110f; font: inherit; font-size: 17px; font-weight: 700; }
+  .help { margin: 22px 0 0; font-size: 13px; color: #7f6f69; text-align: center; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="box"><i class="bi bi-archive"></i></span>FDMS</div>
+    <div class="status mono"><span class="dot"></span>ระบบพร้อมใช้งาน</div>
+  </header>
+  <main>
+    <section>
+      <div class="code mono">FDMS / FACTORY DOCUMENT MANAGEMENT</div>
+      <h1>ทุกเอกสารของโรงงาน<br /><em>อยู่ในที่เดียว</em></h1>
+      <p class="lead">ระบบจัดการคลังเอกสารโรงงาน · บริษัท ตัวอย่างอุตสาหกรรม จำกัด</p>
+      <div class="rows mono">
+        <div><span>สิทธิ์ตามตำแหน่งและบทบาท</span><span>RBAC</span></div>
+        <div><span>ประวัติทุกเวอร์ชันของเอกสาร</span><span>VERSION</span></div>
+        <div><span>แจ้งเตือนกำหนดตรวจทาน</span><span>REVIEW</span></div>
+      </div>
+    </section>
+    <form class="panel">
+      <h2>เข้าสู่ระบบ</h2>
+      <p class="sub">กรอกชื่อผู้ใช้และรหัสผ่านของคุณ</p>
+      <label>ชื่อผู้ใช้ (USERNAME)</label>
+      <div class="field"><i class="bi bi-person"></i><input placeholder="กรอกชื่อผู้ใช้" /></div>
+      <label>รหัสผ่าน (PASSWORD)</label>
+      <div class="field"><i class="bi bi-lock"></i><input type="password" placeholder="กรอกรหัสผ่าน" /><i class="bi bi-eye"></i></div>
+      <button class="go" type="button">เข้าสู่ระบบ</button>
+      <p class="help">ยังไม่มีบัญชี? ติดต่อผู้ดูแลระบบ (ฝ่าย IT)</p>
+    </form>
+  </main>
+</body>
+</html>
